@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaTrade OS — Multi-Module Fintech Dashboard (Ep 1)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg"></div>
+  <div class="app-frame">
+    <!-- Top Pill Navigation -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-dot">⚡</span>
+        <span>NovaTrade <b>OS</b></span>
+      </div>
+
+      <nav class="top-tabs" id="top-tabs">
+        <button class="tab-pill active" data-mod="overview">Overview</button>
+        <button class="tab-pill" data-mod="markets">Markets</button>
+        <button class="tab-pill" data-mod="trade">Order Desk</button>
+        <button class="tab-pill" data-mod="portfolio">Portfolio</button>
+        <button class="tab-pill" data-mod="alerts">Alerts</button>
+      </nav>
+
+      <div class="user-chip">
+        <span class="live-pulse"></span>
+        <span>$128,450</span>
+      </div>
+    </header>
+
+    <div class="main-body">
+      <!-- Left Icon Sidebar -->
+      <aside class="sidebar" id="sidebar">
+        <button class="side-btn active" data-mod="overview" title="Overview">🏠</button>
+        <button class="side-btn" data-mod="markets" title="Markets">📈</button>
+        <button class="side-btn" data-mod="trade" title="Order Desk">⚡</button>
+        <button class="side-btn" data-mod="portfolio" title="Portfolio">💼</button>
+        <button class="side-btn" data-mod="alerts" title="Alerts">🔔</button>
+      </aside>
+
+      <!-- Dynamic Module Workspace -->
+      <main class="workspace" id="workspace"></main>
+    </div>
+
+    <!-- Bottom Status Toast -->
+    <div class="status-toast" id="status-toast">✓ Overview • Live Market Feed</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
